@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jcrdn.wazza",
+      "sha256_cert_fingerprints": [
+        "24:78:FC:5D:B9:F2:06:03:4A:95:CA:96:5B:74:78:86:A8:68:A8:8C:0A:31:C3:F9:E6:86:3E:1F:73:87:F2:81"
+      ]
+    }
+  }
+]
